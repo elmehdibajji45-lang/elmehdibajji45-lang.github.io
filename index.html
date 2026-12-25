@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>El Mehdi Bajji — Healthcare AI & Open-Source Software Engineer</title>
+  <meta name="description" content="Portfolio of El Mehdi Bajji — Digital & AI Engineering student building offline medical imaging AI (MedVision-Quant 2027) and contributing to open-source Python, TypeScript, and CI/CD projects." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav container">
+      <a class="brand" href="#top">elmehdi<span>.ai</span></a>
+      <div class="nav-links">
+        <a href="#flagship">MedVision-Quant</a>
+        <a href="#opensource">Open Source</a>
+        <a href="#skills">Skills</a>
+        <a class="btn btn-sm" href="https://github.com/elmehdibajji45-lang" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </nav>
+
+    <div class="container hero-body" id="top">
+      <span class="pill">Open to International AI &amp; Healthcare Internships (France • Switzerland • Remote)</span>
+      <h1>El Mehdi Bajji</h1>
+      <p class="subtitle">
+        Digital &amp; AI Engineering Student (GDIAS 2) building <strong>100% offline, edge-quantized medical imaging AI</strong>
+        and shipping tested production fixes across <strong>Python, TypeScript, FastAPI, and CI/CD</strong>.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/elmehdibajji45-lang/MedVision-Quant-2027" target="_blank" rel="noopener">Explore MedVision-Quant 2027</a>
+        <a class="btn btn-secondary" href="https://github.com/pulls?q=is%3Apr+author%3Aelmehdibajji45-lang+is%3Amerged" target="_blank" rel="noopener">Browse 21+ Merged PRs</a>
+      </div>
+
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <div class="metric-val">21+</div>
+          <div class="metric-label">Merged Open-Source PRs</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">1.34×</div>
+          <div class="metric-label">Dual-Pass INT8→FP32 Speedup</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">−32.89%</div>
+          <div class="metric-label">Peak VRAM on GTX 1650 Ti (4GB)</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">100%</div>
+          <div class="metric-label">Offline Clinical Workstation</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="flagship" class="section">
+      <div class="section-head">
+        <span class="eyebrow">Flagship Healthcare AI Build</span>
+        <h2>MedVision-Quant 2027 (Genesis Local Edition)</h2>
+      </div>
+      <div class="flagship-card">
+        <div class="flagship-main">
+          <p>
+            A zero-cloud, multi-modal clinical imaging workstation engineered for resource-constrained hardware
+            (<strong>NVIDIA GTX 1650 Ti 4GB VRAM</strong>, 32GB RAM) with an embedded DICOMweb PACS, FastAPI backend,
+            and Next.js 15 + Three.js 3D clinical UI.
+          </p>
+          <ul class="feature-list">
+            <li><strong>Adaptive Dual-Pass Engine:</strong> CPU ONNX Runtime INT8 scout (<code>0.0381 MB</code>) triggers targeted GPU FP32 surgical zoom, cutting peak VRAM by <code>32.89%</code> (<code>112.45 MB</code>) at <code>157.43 ms</code> median latency.</li>
+            <li><strong>4D Patient Digital Twin:</strong> 3D anisotropic Fisher-Kolmogorov PDE tumor growth solver coupled with linear-quadratic radiotherapy response modeling.</li>
+            <li><strong>Counterfactual Healthy-Twin XAI:</strong> Harmonic contralateral inpainting with conformal 95% uncertainty rings (Brain MRI Dice <code>0.6192</code>, XAI ΔP <code>−99.4%</code>).</li>
+            <li><strong>Deterministic Clinical Copilot:</strong> Offline Ollama + deterministic verifier + Whisper INT8 voice control with automatic DICOM PHI scrubbing.</li>
+          </ul>
+          <div class="tags">
+            <span>Python</span><span>PyTorch</span><span>ONNX Runtime INT8</span><span>MONAI</span>
+            <span>SimpleITK</span><span>FastAPI</span><span>Next.js 15</span><span>Three.js</span>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://github.com/elmehdibajji45-lang/MedVision-Quant-2027" target="_blank" rel="noopener">View Repository &amp; Benchmarks →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="opensource" class="section">
+      <div class="section-head">
+        <span class="eyebrow">Verified Engineering Track Record</span>
+        <h2>Selected Merged Open-Source Contributions</h2>
+      </div>
+      <div class="cards-grid">
+        <a class="pr-card" href="https://github.com/Siddhant-K-code/agent-trace/pull/879" target="_blank" rel="noopener">
+          <div class="pr-top"><span class="pr-repo">Siddhant-K-code/agent-trace</span><span class="badge-merged">Merged</span></div>
+          <h3>Docker Hub Token Redaction (#879)</h3>
+          <p>Added secret redaction patterns for <code>dckr_pat_</code> and <code>dckr_oat_</code> access tokens in agent trace logs.</p>
+        </a>
+        <a class="pr-card" href="https://github.com/safetrustcr/backend-SafeTrust/pull/980" target="_blank" rel="noopener">
+          <div class="pr-top"><span class="pr-repo">safetrustcr/backend-SafeTrust</span><span class="badge-merged">Merged</span></div>
+          <h3>CI/CD Timeout &amp; Concurrency Hardening (#980)</h3>
+          <p>Enforced job timeouts and PR-safe concurrency cancellation across all GitHub Actions workflows.</p>
+        </a>
+        <a class="pr-card" href="https://github.com/onkardongare/Smart_Climate_Engine/pull/33" target="_blank" rel="noopener">
+          <div class="pr-top"><span class="pr-repo">onkardongare/Smart_Climate_Engine</span><span class="badge-merged">Merged</span></div>
+          <h3>Deadline-Aware ML Candidate Ranking (#32 &amp; #33)</h3>
+          <p>Fixed road width attribute lookup in heuristic duration estimation and added FastAPI boundary validation.</p>
+        </a>
+        <a class="pr-card" href="https://github.com/haseeb786-code/portal-app/pull/74" target="_blank" rel="noopener">
+          <div class="pr-top"><span class="pr-repo">haseeb786-code/portal-app</span><span class="badge-merged">Merged</span></div>
+          <h3>Telegram Markdown Escaping (#74)</h3>
+          <p>Escaped dynamic Markdown control characters in <code>RubricAuditor.format_telegram_alert</code> with regression tests.</p>
+        </a>
+        <a class="pr-card" href="https://github.com/mohmad-dev/egypt-id-js/pull/18" target="_blank" rel="noopener">
+          <div class="pr-top"><span class="pr-repo">mohmad-dev/egypt-id-js</span><span class="badge-merged">Merged</span></div>
+          <h3>TypeScript <code>getAge</code> Helper (#18)</h3>
+          <p>Implemented age calculation with leap-year handling, JSDoc, and full Vitest + <code>tsc</code> verification.</p>
+        </a>
+        <a class="pr-card" href="https://github.com/cryptuon/switchboard/pull/68" target="_blank" rel="noopener">
+          <div class="pr-top"><span class="pr-repo">cryptuon/switchboard</span><span class="badge-merged">Merged</span></div>
+          <h3>Dynamic CLI Registry Discovery (#68)</h3>
+          <p>Derived demo CLI networks directly from <code>ConnectorFactory</code> registry to eliminate drift.</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-head">
+        <span class="eyebrow">Capabilities</span>
+        <h2>Technical Stack</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>AI, ML &amp; Medical Imaging</h3>
+          <p>PyTorch, ONNX Runtime (INT8 Quantization), MONAI, SimpleITK, scikit-learn, OpenCV, Counterfactual XAI, 3D/4D PDE Modeling</p>
+        </div>
+        <div class="skill-box">
+          <h3>Backend &amp; APIs</h3>
+          <p>Python, FastAPI, Pydantic, SQLite, DICOMweb PACS, Node.js, TypeScript, REST &amp; WebSocket APIs</p>
+        </div>
+        <div class="skill-box">
+          <h3>Frontend &amp; Visualization</h3>
+          <p>Next.js 15, React, Three.js (3D Medical Rendering), Tailwind CSS, Recharts</p>
+        </div>
+        <div class="skill-box">
+          <h3>Testing, Security &amp; CI/CD</h3>
+          <p>pytest, Vitest, Playwright, node:test, GitHub Actions, Secret Redaction, Input Boundary Validation</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>El Mehdi Bajji • Morocco (UTC+1) • <a href="https://github.com/elmehdibajji45-lang" target="_blank" rel="noopener">github.com/elmehdibajji45-lang</a></p>
+  </footer>
+</body>
+</html>
