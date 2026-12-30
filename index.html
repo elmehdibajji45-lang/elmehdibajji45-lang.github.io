@@ -3,38 +3,57 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>El Mehdi Bajji — Healthcare AI & Open-Source Software Engineer</title>
-  <meta name="description" content="Portfolio of El Mehdi Bajji — Digital & AI Engineering student building offline medical imaging AI (MedVision-Quant 2027) and contributing to open-source Python, TypeScript, and CI/CD projects." />
+  <title>El Mehdi Bajji — AI, Systems &amp; Full-Stack Engineer</title>
+  <meta name="description" content="Portfolio of El Mehdi Bajji — AI &amp; Full-Stack Engineer with 64+ merged open-source PRs across 34+ repositories, building offline edge-quantized medical AI (MedVision-Quant 2027), neuro-symbolic systems (VoxPulse AI), and production TypeScript/Python software." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="hero">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
     <nav class="nav container">
       <a class="brand" href="#top">elmehdi<span>.ai</span></a>
       <div class="nav-links">
-        <a href="#flagship">MedVision-Quant</a>
-        <a href="#opensource">Open Source</a>
-        <a href="#skills">Skills</a>
-        <a class="btn btn-sm" href="https://github.com/elmehdibajji45-lang" target="_blank" rel="noopener">GitHub</a>
+        <a href="#systems">Systems</a>
+        <a href="#opensource">64 Merged PRs</a>
+        <a href="#stack">Stack</a>
+        <a href="#background">Background</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-sm" href="https://github.com/elmehdibajji45-lang" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </nav>
+  </header>
 
-    <div class="container hero-body" id="top">
-      <span class="pill">Open to International AI &amp; Healthcare Internships (France • Switzerland • Remote)</span>
+  <main>
+    <section class="hero container" id="top">
+      <div class="hero-status">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        Open to Remote AI / Full-Stack Roles &amp; International Internships
+      </div>
       <h1>El Mehdi Bajji</h1>
-      <p class="subtitle">
-        Digital &amp; AI Engineering Student (GDIAS 2) building <strong>100% offline, edge-quantized medical imaging AI</strong>
-        and shipping tested production fixes across <strong>Python, TypeScript, FastAPI, and CI/CD</strong>.
+      <p class="hero-lead">
+        AI, Systems &amp; Full-Stack Engineer shipping <strong>100% offline edge-quantized medical AI</strong>,
+        <strong>neuro-symbolic RAG pipelines</strong>, and <strong>64+ maintainer-reviewed PRs</strong> across Python, TypeScript, and Rust.
       </p>
+
       <div class="cta-row">
-        <a class="btn btn-primary" href="https://github.com/elmehdibajji45-lang/MedVision-Quant-2027" target="_blank" rel="noopener">Explore MedVision-Quant 2027</a>
-        <a class="btn btn-secondary" href="https://github.com/pulls?q=is%3Apr+author%3Aelmehdibajji45-lang+is%3Amerged" target="_blank" rel="noopener">Browse 21+ Merged PRs</a>
+        <a class="btn btn-primary" href="#systems">Explore Flagship Systems</a>
+        <a class="btn btn-secondary" href="https://github.com/pulls?q=is%3Apr+author%3Aelmehdibajji45-lang+is%3Amerged" target="_blank" rel="noopener">Browse All 64 Merged PRs ↗</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/el-mehdi-bajji-b31639342" target="_blank" rel="noopener">LinkedIn ↗</a>
       </div>
 
       <div class="metrics-grid">
         <div class="metric-card">
-          <div class="metric-val">21+</div>
+          <div class="metric-val">64</div>
           <div class="metric-label">Merged Open-Source PRs</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">34+</div>
+          <div class="metric-label">Independent OSS Repositories</div>
         </div>
         <div class="metric-card">
           <div class="metric-val">1.34×</div>
@@ -42,86 +61,167 @@
         </div>
         <div class="metric-card">
           <div class="metric-val">−32.89%</div>
-          <div class="metric-label">Peak VRAM on GTX 1650 Ti (4GB)</div>
-        </div>
-        <div class="metric-card">
-          <div class="metric-val">100%</div>
-          <div class="metric-label">Offline Clinical Workstation</div>
+          <div class="metric-label">Peak VRAM on 4GB GTX 1650 Ti</div>
         </div>
       </div>
-    </div>
-  </header>
+    </section>
 
-  <main class="container">
-    <section id="flagship" class="section">
+    <section id="systems" class="section container">
       <div class="section-head">
-        <span class="eyebrow">Flagship Healthcare AI Build</span>
-        <h2>MedVision-Quant 2027 (Genesis Local Edition)</h2>
+        <span class="eyebrow">Flagship Engineering</span>
+        <h2>Production &amp; Research Systems</h2>
+        <p class="section-sub">Built end-to-end with deterministic verification, strict hardware budgets, and zero cloud lock-in.</p>
       </div>
-      <div class="flagship-card">
-        <div class="flagship-main">
-          <p>
-            A zero-cloud, multi-modal clinical imaging workstation engineered for resource-constrained hardware
-            (<strong>NVIDIA GTX 1650 Ti 4GB VRAM</strong>, 32GB RAM) with an embedded DICOMweb PACS, FastAPI backend,
-            and Next.js 15 + Three.js 3D clinical UI.
+
+      <div class="systems-grid">
+        <article class="system-card system-featured">
+          <div class="system-top">
+            <span class="system-tag">Healthcare AI • Edge Quantization</span>
+            <a class="repo-link" href="https://github.com/elmehdibajji45-lang/MedVision-Quant-2027" target="_blank" rel="noopener">GitHub Repo ↗</a>
+          </div>
+          <h3>MedVision-Quant 2027</h3>
+          <p class="system-desc">
+            Zero-cloud, multi-modal clinical imaging workstation engineered for 4GB VRAM GPUs with an embedded DICOMweb PACS, FastAPI backend, and Next.js 15 + Three.js 3D viewport.
           </p>
           <ul class="feature-list">
             <li><strong>Adaptive Dual-Pass Engine:</strong> CPU ONNX Runtime INT8 scout (<code>0.0381 MB</code>) triggers targeted GPU FP32 surgical zoom, cutting peak VRAM by <code>32.89%</code> (<code>112.45 MB</code>) at <code>157.43 ms</code> median latency.</li>
             <li><strong>4D Patient Digital Twin:</strong> 3D anisotropic Fisher-Kolmogorov PDE tumor growth solver coupled with linear-quadratic radiotherapy response modeling.</li>
-            <li><strong>Counterfactual Healthy-Twin XAI:</strong> Harmonic contralateral inpainting with conformal 95% uncertainty rings (Brain MRI Dice <code>0.6192</code>, XAI ΔP <code>−99.4%</code>).</li>
-            <li><strong>Deterministic Clinical Copilot:</strong> Offline Ollama + deterministic verifier + Whisper INT8 voice control with automatic DICOM PHI scrubbing.</li>
+            <li><strong>Counterfactual XAI &amp; Copilot:</strong> Harmonic contralateral inpainting (Brain MRI Dice <code>0.6192</code>, ΔP <code>−99.4%</code>), offline Ollama verifier, Whisper INT8 voice control, and DICOM PHI scrubbing.</li>
           </ul>
           <div class="tags">
-            <span>Python</span><span>PyTorch</span><span>ONNX Runtime INT8</span><span>MONAI</span>
-            <span>SimpleITK</span><span>FastAPI</span><span>Next.js 15</span><span>Three.js</span>
+            <span>PyTorch</span><span>ONNX Runtime INT8</span><span>MONAI</span><span>SimpleITK</span><span>FastAPI</span><span>Next.js 15</span><span>Three.js</span>
           </div>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="https://github.com/elmehdibajji45-lang/MedVision-Quant-2027" target="_blank" rel="noopener">View Repository &amp; Benchmarks →</a>
+        </article>
+
+        <article class="system-card">
+          <div class="system-top">
+            <span class="system-tag">Neuro-Symbolic AI • Local RAG</span>
+            <a class="repo-link" href="https://github.com/elmehdibajji45-lang/voxpulse-ai" target="_blank" rel="noopener">GitHub Repo ↗</a>
           </div>
-        </div>
+          <h3>VoxPulse AI</h3>
+          <p class="system-desc">
+            100% local neuro-symbolic clinical voice platform uniting 43 acoustic vocal biomarkers with an SNR quality gate, SWI-Prolog First-Order Logic rules, and a FAISS/Ollama clinical RAG.
+          </p>
+          <ul class="feature-list">
+            <li><strong>Acoustic Pipeline:</strong> Extracts 43 jitter, shimmer, HNR, MFCC, and spectral biomarkers with automated SNR rejection before inference.</li>
+            <li><strong>Symbolic Verification:</strong> SWI-Prolog rule engine cross-checks ML predictions against clinical contraindications and symptom constraints.</li>
+          </ul>
+          <div class="tags">
+            <span>Python</span><span>Scikit-learn</span><span>SWI-Prolog</span><span>FAISS</span><span>Ollama</span><span>Signal Processing</span>
+          </div>
+        </article>
+
+        <article class="system-card">
+          <div class="system-top">
+            <span class="system-tag">Full-Stack • Workflow Automation</span>
+            <a class="repo-link" href="https://github.com/elmehdibajji45-lang/lendloop" target="_blank" rel="noopener">GitHub Repo ↗</a>
+          </div>
+          <h3>LendLoop</h3>
+          <p class="system-desc">
+            Real-time peer-to-peer lending and automated workflow platform with strict auth boundaries, reactive state sync, and cryptographically signed webhook pipelines.
+          </p>
+          <ul class="feature-list">
+            <li><strong>Signed Automation:</strong> HMAC-SHA256 verified n8n webhook dispatch with idempotency keys and replay protection.</li>
+            <li><strong>Modern Stack:</strong> End-to-end TypeScript across Next.js App Router, Convex real-time database, and Clerk authentication.</li>
+          </ul>
+          <div class="tags">
+            <span>Next.js</span><span>TypeScript</span><span>Convex</span><span>Clerk</span><span>HMAC-SHA256</span><span>n8n</span>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section id="opensource" class="section">
+    <section id="opensource" class="section container">
       <div class="section-head">
-        <span class="eyebrow">Verified Engineering Track Record</span>
-        <h2>Selected Merged Open-Source Contributions</h2>
+        <span class="eyebrow">Verified Track Record</span>
+        <h2>Selected Merged Contributions (64 PRs)</h2>
+        <p class="section-sub">Filter by domain — every card links directly to a maintainer-reviewed, merged PR.</p>
       </div>
-      <div class="cards-grid">
-        <a class="pr-card" href="https://github.com/Siddhant-K-code/agent-trace/pull/879" target="_blank" rel="noopener">
-          <div class="pr-top"><span class="pr-repo">Siddhant-K-code/agent-trace</span><span class="badge-merged">Merged</span></div>
-          <h3>Docker Hub Token Redaction (#879)</h3>
-          <p>Added secret redaction patterns for <code>dckr_pat_</code> and <code>dckr_oat_</code> access tokens in agent trace logs.</p>
+
+      <div class="filter-bar" role="tablist" aria-label="Filter open-source contributions">
+        <button class="filter-btn active" data-filter="all" type="button">All Highlights</button>
+        <button class="filter-btn" data-filter="security" type="button">Security &amp; Guardrails</button>
+        <button class="filter-btn" data-filter="systems" type="button">Systems, CLI &amp; CI</button>
+        <button class="filter-btn" data-filter="ai" type="button">AI, KG &amp; Algorithms</button>
+        <button class="filter-btn" data-filter="fullstack" type="button">Full-Stack &amp; IDE</button>
+      </div>
+
+      <div class="cards-grid" id="pr-grid">
+        <a class="pr-card" data-category="security" href="https://github.com/neretj/pii-firewall/pull/17" target="_blank" rel="noopener">
+          <div class="pr-top"><span class="pr-repo">neretj/pii-firewall</span><span class="badge-merged">Merged • #17 &amp; #18</span></div>
+          <h3>Luhn Card Checksum &amp; Multi-Country Phone PII</h3>
+          <p>Added Luhn validation to eliminate false-positive credit card detections and extended phone regexes for US, PT, and DE formats.</p>
         </a>
-        <a class="pr-card" href="https://github.com/safetrustcr/backend-SafeTrust/pull/980" target="_blank" rel="noopener">
-          <div class="pr-top"><span class="pr-repo">safetrustcr/backend-SafeTrust</span><span class="badge-merged">Merged</span></div>
-          <h3>CI/CD Timeout &amp; Concurrency Hardening (#980)</h3>
+
+        <a class="pr-card" data-category="security" href="https://github.com/harsha6107/mcp-hitl-guard/pull/96" target="_blank" rel="noopener">
+          <div class="pr-top"><span class="pr-repo">harsha6107/mcp-hitl-guard</span><span class="badge-merged">Merged • #96</span></div>
+          <h3>Fail-Closed Workspace Guard</h3>
+          <p>Hardened MCP HITL authorization boundary to fail closed on non-string <code>workspace_param</code> payloads.</p>
+        </a>
+
+        <a class="pr-card" data-category="security" href="https://github.com/Siddhant-K-code/agent-trace/pull/879" target="_blank" rel="noopener">
+          <div class="pr-top"><span class="pr-repo">Siddhant-K-code/agent-trace</span><span class="badge-merged">Merged • #879</span></div>
+          <h3>Docker Hub Token Redaction</h3>
+          <p>Added secret redaction patterns for <code>dckr_pat_</code> and <code>dckr_oat_</code> access tokens in agent execution traces.</p>
+        </a>
+
+        <a class="pr-card" data-category="ai" href="https://github.com/Rynia/wirepulse/pull/55" target="_blank" rel="noopener">
+          <div class="pr-top"><span class="pr-repo">Rynia/wirepulse</span><span class="badge-merged">Merged • #55–#70</span></div>
+          <h3>Linear-Time Thompson NFA Globs</h3>
+          <p>Replaced exponential backtracking workspace glob matching with a deterministic O(n) Thompson NFA + Mermaid parser fixes.</p>
+        </a>
+
+        <a class="pr-card" data-category="ai" href="https://github.com/Sudhan-io/Caelus/pull/108" target="_blank" rel="noopener">
+          <div class="pr-top"><span class="pr-repo">Sudhan-io/Caelus</span><span class="badge-merged">Merged • #98–#108</span></div>
+          <h3>Obsidian Knowledge Graph &amp; Quarantine</h3>
+          <p>Fixed double-frontmatter parsing, memory quarantine edge cases, and vault KG indexing across 5 merged PRs.</p>
+        </a>
+
+        <a class="pr-card" data-category="fullstack" href="https://github.com/BenCoden/code-tasks/pull/29" target="_blank" rel="noopener">
+          <div class="pr-top"><span class="pr-repo">BenCoden/code-tasks</span><span class="badge-merged">Merged • #22–#30</span></div>
+          <h3>VS Code Priority Markers, Links &amp; Owner Assignment</h3>
+          <p>Shipped <code>TODO!</code>/<code>P1–P3</code> priority sorting, clickable <code>AB#1234</code> links, cursor tracking, and owner assignment in v0.4.3–0.4.4.</p>
+        </a>
+
+        <a class="pr-card" data-category="systems" href="https://github.com/saftman/streamkit/pull/223" target="_blank" rel="noopener">
+          <div class="pr-top"><span class="pr-repo">saftman/streamkit</span><span class="badge-merged">Merged • 6 PRs</span></div>
+          <h3>MediaMTX v3 CLI &amp; SSH Telemetry</h3>
+          <p>Delivered portable Windows OBS setup, MediaMTX v3 CLI migration, SSH tunnel telemetry, and <code>--text-source</code> across 6 PRs.</p>
+        </a>
+
+        <a class="pr-card" data-category="systems" href="https://github.com/mikomiel/merge-guard/pull/233" target="_blank" rel="noopener">
+          <div class="pr-top"><span class="pr-repo">mikomiel/merge-guard</span><span class="badge-merged">Merged • 4 PRs</span></div>
+          <h3>UTF-8 BOM Policy &amp; Refusal Diagnostics</h3>
+          <p>Added UTF-8 BOM handling, Python 3.11+ runtime guards, and structured refusal diagnostics.</p>
+        </a>
+
+        <a class="pr-card" data-category="systems" href="https://github.com/safetrustcr/backend-SafeTrust/pull/980" target="_blank" rel="noopener">
+          <div class="pr-top"><span class="pr-repo">safetrustcr/backend-SafeTrust</span><span class="badge-merged">Merged • #980</span></div>
+          <h3>CI/CD Timeout &amp; Concurrency Hardening</h3>
           <p>Enforced job timeouts and PR-safe concurrency cancellation across all GitHub Actions workflows.</p>
         </a>
-        <a class="pr-card" href="https://github.com/onkardongare/Smart_Climate_Engine/pull/33" target="_blank" rel="noopener">
-          <div class="pr-top"><span class="pr-repo">onkardongare/Smart_Climate_Engine</span><span class="badge-merged">Merged</span></div>
-          <h3>Deadline-Aware ML Candidate Ranking (#32 &amp; #33)</h3>
-          <p>Fixed road width attribute lookup in heuristic duration estimation and added FastAPI boundary validation.</p>
+
+        <a class="pr-card" data-category="fullstack" href="https://github.com/study8677/memobox/pull/19" target="_blank" rel="noopener">
+          <div class="pr-top"><span class="pr-repo">study8677/memobox</span><span class="badge-merged">Merged • #19</span></div>
+          <h3>CLI Source ID Deduplication</h3>
+          <p>Deduplicated repeated source IDs in <code>curate merge</code> to prevent duplicate context and double-archiving.</p>
         </a>
-        <a class="pr-card" href="https://github.com/haseeb786-code/portal-app/pull/74" target="_blank" rel="noopener">
-          <div class="pr-top"><span class="pr-repo">haseeb786-code/portal-app</span><span class="badge-merged">Merged</span></div>
-          <h3>Telegram Markdown Escaping (#74)</h3>
-          <p>Escaped dynamic Markdown control characters in <code>RubricAuditor.format_telegram_alert</code> with regression tests.</p>
+
+        <a class="pr-card" data-category="ai" href="https://github.com/stratum-org/stratum-open/pull/463" target="_blank" rel="noopener">
+          <div class="pr-top"><span class="pr-repo">stratum-org/stratum-open</span><span class="badge-merged">Merged • #463</span></div>
+          <h3>Hotspot Analyzer Test Exclusion</h3>
+          <p>Filtered test suites (<code>*_tests.*</code>, <code>tests.rs</code>) from code hotspot scoring for accurate architectural signal.</p>
         </a>
-        <a class="pr-card" href="https://github.com/mohmad-dev/egypt-id-js/pull/18" target="_blank" rel="noopener">
-          <div class="pr-top"><span class="pr-repo">mohmad-dev/egypt-id-js</span><span class="badge-merged">Merged</span></div>
-          <h3>TypeScript <code>getAge</code> Helper (#18)</h3>
-          <p>Implemented age calculation with leap-year handling, JSDoc, and full Vitest + <code>tsc</code> verification.</p>
-        </a>
-        <a class="pr-card" href="https://github.com/cryptuon/switchboard/pull/68" target="_blank" rel="noopener">
-          <div class="pr-top"><span class="pr-repo">cryptuon/switchboard</span><span class="badge-merged">Merged</span></div>
-          <h3>Dynamic CLI Registry Discovery (#68)</h3>
-          <p>Derived demo CLI networks directly from <code>ConnectorFactory</code> registry to eliminate drift.</p>
+
+        <a class="pr-card" data-category="fullstack" href="https://github.com/cryptuon/switchboard/pull/68" target="_blank" rel="noopener">
+          <div class="pr-top"><span class="pr-repo">cryptuon/switchboard</span><span class="badge-merged">Merged • #68</span></div>
+          <h3>Dynamic CLI Registry Discovery</h3>
+          <p>Derived demo CLI networks directly from <code>ConnectorFactory</code> registry to eliminate configuration drift.</p>
         </a>
       </div>
     </section>
 
-    <section id="skills" class="section">
+    <section id="stack" class="section container">
       <div class="section-head">
         <span class="eyebrow">Capabilities</span>
         <h2>Technical Stack</h2>
@@ -129,26 +229,77 @@
       <div class="skills-grid">
         <div class="skill-box">
           <h3>AI, ML &amp; Medical Imaging</h3>
-          <p>PyTorch, ONNX Runtime (INT8 Quantization), MONAI, SimpleITK, scikit-learn, OpenCV, Counterfactual XAI, 3D/4D PDE Modeling</p>
+          <p>PyTorch, ONNX Runtime (INT8), MONAI, SimpleITK, Scikit-learn, OpenCV, Counterfactual XAI, 4D PDE Modeling, Local RAG (FAISS / Ollama), SWI-Prolog</p>
         </div>
         <div class="skill-box">
-          <h3>Backend &amp; APIs</h3>
-          <p>Python, FastAPI, Pydantic, SQLite, DICOMweb PACS, Node.js, TypeScript, REST &amp; WebSocket APIs</p>
+          <h3>Languages &amp; Backend</h3>
+          <p>Python, TypeScript, JavaScript, Rust, C/C++, SQL, FastAPI, Pydantic, Node.js, PostgreSQL, SQLite, DICOMweb PACS</p>
         </div>
         <div class="skill-box">
-          <h3>Frontend &amp; Visualization</h3>
-          <p>Next.js 15, React, Three.js (3D Medical Rendering), Tailwind CSS, Recharts</p>
+          <h3>Frontend &amp; 3D Visualization</h3>
+          <p>Next.js 15, React, Three.js (3D Medical Rendering), Tailwind CSS, Convex, Clerk Auth</p>
         </div>
         <div class="skill-box">
           <h3>Testing, Security &amp; CI/CD</h3>
-          <p>pytest, Vitest, Playwright, node:test, GitHub Actions, Secret Redaction, Input Boundary Validation</p>
+          <p>pytest, Vitest, Mocha, node:test, Playwright, GitHub Actions Hardening, Secret Redaction, Input Boundary Validation</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="background" class="section container">
+      <div class="section-head">
+        <span class="eyebrow">Education &amp; Experience</span>
+        <h2>Engineering Background</h2>
+      </div>
+      <div class="timeline-grid">
+        <div class="timeline-card">
+          <span class="timeline-date">2025 – Present</span>
+          <h3>Engineering Degree — Digital Engineering &amp; AI in Healthcare</h3>
+          <p class="timeline-org">SUPTECH Santé / UIB, Essaouira</p>
+          <p>Specializing in medical imaging AI, edge quantization, clinical decision support, and biomedical data systems.</p>
+        </div>
+        <div class="timeline-card">
+          <span class="timeline-date">2023 – 2025</span>
+          <h3>Preparatory Classes for Engineering Schools (CPGE)</h3>
+          <p class="timeline-org">Biomedical Engineering Track</p>
+          <p>Intensive mathematics, physics, computer science, and engineering fundamentals.</p>
+        </div>
+        <div class="timeline-card">
+          <span class="timeline-date">2025 – Present</span>
+          <h3>Co-founder &amp; Technical Lead</h3>
+          <p class="timeline-org">MOGA &amp; MOR • Freelance AI &amp; Full-Stack</p>
+          <p>Built AI CRM/WhatsApp automation tools, predictive churn dashboards, and production web applications.</p>
+        </div>
+        <div class="timeline-card">
+          <span class="timeline-date">Aug 2026</span>
+          <h3>Biomedical Engineering Intern</h3>
+          <p class="timeline-org">Akdital International Hospital, Agadir</p>
+          <p>Hospital biomedical equipment lifecycle, clinical safety checks, and preventive maintenance workflows.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <div class="contact-card">
+        <div>
+          <span class="eyebrow">Let's Build Together</span>
+          <h2>Ready for AI, Full-Stack &amp; Systems Roles</h2>
+          <p class="section-sub">Based in Morocco (UTC+1) • Available immediately for remote engineering roles and 2027 international internships.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:elmehdibajji45@gmail.com">elmehdibajji45@gmail.com</a>
+          <a class="btn btn-secondary" href="https://github.com/elmehdibajji45-lang" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/el-mehdi-bajji-b31639342" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn btn-ghost" href="https://wa.me/212770762941" target="_blank" rel="noopener">WhatsApp +212 770 762 941</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="footer container">
-    <p>El Mehdi Bajji • Morocco (UTC+1) • <a href="https://github.com/elmehdibajji45-lang" target="_blank" rel="noopener">github.com/elmehdibajji45-lang</a></p>
+    <p>El Mehdi Bajji • Essaouira, Morocco (UTC+1) • <a href="https://github.com/elmehdibajji45-lang" target="_blank" rel="noopener">github.com/elmehdibajji45-lang</a></p>
   </footer>
+
+  <script src="app.js"></script>
 </body>
 </html>
