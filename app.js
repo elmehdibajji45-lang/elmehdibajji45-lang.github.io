@@ -1,5 +1,5 @@
 (function () {
-  // 1. Scroll-reveal animations
+  // 1. Smooth scroll-reveal animations
   const reveals = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
     const observer = new IntersectionObserver(
@@ -11,14 +11,14 @@
           }
         });
       },
-      { threshold: 0.1 }
+      { threshold: 0.08 }
     );
     reveals.forEach((el) => observer.observe(el));
   } else {
     reveals.forEach((el) => el.classList.add("in-view"));
   }
 
-  // 2. Typing role rotator
+  // 2. Smooth typing role rotator
   const typedEl = document.getElementById("typed-role");
   const roles = [
     "AI, Systems & Full-Stack Engineer",
@@ -30,7 +30,9 @@
     let roleIdx = 0;
     let charIdx = roles[0].length;
     let deleting = true;
+    let pauseUntil = performance.now() + 1800;
     setInterval(() => {
+      if (performance.now() < pauseUntil) return;
       const current = roles[roleIdx];
       if (deleting) {
         charIdx = Math.max(0, charIdx - 1);
@@ -43,23 +45,22 @@
         charIdx = Math.min(current.length, charIdx + 1);
         typedEl.textContent = current.slice(0, charIdx);
         if (charIdx === current.length) {
-          setTimeout(() => {
-            deleting = true;
-          }, 1400);
+          deleting = true;
+          pauseUntil = performance.now() + 1800;
         }
       }
-    }, 55);
+    }, 48);
   }
 
-  // 3. Animated metric counters + live GitHub PR count sync
+  // 3. Smooth metric counters + live GitHub PR count sync
   function animateCounter(el, target, decimals, suffix) {
-    const duration = 900;
+    const duration = 1100;
     const start = performance.now();
     const isNeg = target < 0;
     const absTarget = Math.abs(target);
     function frame(now) {
       const p = Math.min(1, (now - start) / duration);
-      const eased = 1 - Math.pow(1 - p, 3);
+      const eased = 1 - Math.pow(1 - p, 4);
       const val = (absTarget * eased).toFixed(decimals);
       el.textContent = `${isNeg ? "−" : ""}${val}${suffix}`;
       if (p < 1) requestAnimationFrame(frame);
@@ -88,19 +89,20 @@
     })
     .catch(() => {});
 
-  // 4. Interactive Hero Particle Constellation Canvas
+  // 4. Champagne-Gold & Platinum Hero Constellation Canvas
   const canvas = document.getElementById("hero-canvas");
   if (canvas && canvas.getContext) {
     const ctx = canvas.getContext("2d");
     let width = 0;
     let height = 0;
     const mouse = { x: -9999, y: -9999 };
-    const nodes = Array.from({ length: 42 }, () => ({
+    const nodes = Array.from({ length: 38 }, (_, i) => ({
       x: Math.random(),
       y: Math.random(),
-      vx: (Math.random() - 0.5) * 0.0005,
-      vy: (Math.random() - 0.5) * 0.0005,
-      r: 1.5 + Math.random() * 1.8,
+      vx: (Math.random() - 0.5) * 0.00035,
+      vy: (Math.random() - 0.5) * 0.00035,
+      r: 1.3 + Math.random() * 1.6,
+      gold: i % 2 === 0,
     }));
 
     function resize() {
@@ -124,18 +126,16 @@
         const px = n.x * width;
         const py = n.y * height;
 
-        ctx.fillStyle = "rgba(56, 189, 248, 0.55)";
+        ctx.fillStyle = n.gold ? "rgba(212, 175, 55, 0.5)" : "rgba(244, 244, 245, 0.3)";
         ctx.beginPath();
         ctx.arc(px, py, n.r, 0, Math.PI * 2);
         ctx.fill();
 
         for (let j = i + 1; j < nodes.length; j++) {
           const m = nodes[j];
-          const dx = px - m.x * width;
-          const dy = py - m.y * height;
-          const dist = Math.hypot(dx, dy);
-          if (dist < 130) {
-            ctx.strokeStyle = `rgba(56, 189, 248, ${0.14 * (1 - dist / 130)})`;
+          const dist = Math.hypot(px - m.x * width, py - m.y * height);
+          if (dist < 135) {
+            ctx.strokeStyle = `rgba(212, 175, 55, ${0.11 * (1 - dist / 135)})`;
             ctx.lineWidth = 1;
             ctx.beginPath();
             ctx.moveTo(px, py);
@@ -144,8 +144,8 @@
           }
         }
         const md = Math.hypot(px - mouse.x, py - mouse.y);
-        if (md < 160) {
-          ctx.strokeStyle = `rgba(16, 185, 129, ${0.28 * (1 - md / 160)})`;
+        if (md < 170) {
+          ctx.strokeStyle = `rgba(245, 230, 179, ${0.24 * (1 - md / 170)})`;
           ctx.beginPath();
           ctx.moveTo(px, py);
           ctx.lineTo(mouse.x, mouse.y);
@@ -157,7 +157,7 @@
     requestAnimationFrame(draw);
   }
 
-  // 5. MedVision-Quant Interactive Screenshot Gallery + Auto-Advance
+  // 5. MedVision-Quant Smooth Crossfade Gallery + Auto-Advance
   const mvImg = document.getElementById("mv-main-img");
   const mvCaption = document.getElementById("mv-caption");
   const mvButtons = Array.from(document.querySelectorAll("#mv-thumbs .thumb-btn"));
@@ -167,14 +167,18 @@
     mvIdx = index;
     const btn = mvButtons[index];
     mvButtons.forEach((b) => b.classList.toggle("active", b === btn));
-    mvImg.src = btn.getAttribute("data-src") || "";
-    mvCaption.textContent = btn.getAttribute("data-title") || "";
+    mvImg.classList.add("is-fading");
+    setTimeout(() => {
+      mvImg.src = btn.getAttribute("data-src") || "";
+      mvCaption.textContent = btn.getAttribute("data-title") || "";
+      mvImg.classList.remove("is-fading");
+    }, 120);
   }
   mvButtons.forEach((btn, idx) => {
     btn.addEventListener("click", () => selectMv(idx));
   });
   if (mvButtons.length > 1) {
-    setInterval(() => selectMv((mvIdx + 1) % mvButtons.length), 5000);
+    setInterval(() => selectMv((mvIdx + 1) % mvButtons.length), 5500);
   }
 
   // 6. VoxPulse AI Video + Screenshot Switcher
@@ -199,8 +203,10 @@
           vpVideo.classList.add("is-hidden");
         }
         if (vpImg) {
+          vpImg.classList.add("is-fading");
           vpImg.src = btn.getAttribute("data-src") || "";
           vpImg.classList.remove("is-hidden");
+          requestAnimationFrame(() => vpImg.classList.remove("is-fading"));
         }
       }
     });
@@ -261,16 +267,12 @@
     });
   });
 
-  // 9. Subtle 3D Tilt on Hover
-  document.querySelectorAll(".tilt-card").forEach((card) => {
+  // 9. Smooth Cursor Spotlight Across Cards
+  document.querySelectorAll(".metric-card, .system-card, .pr-card, .skill-box, .timeline-card").forEach((card) => {
     card.addEventListener("mousemove", (e) => {
       const r = card.getBoundingClientRect();
-      const x = (e.clientX - r.left) / r.width - 0.5;
-      const y = (e.clientY - r.top) / r.height - 0.5;
-      card.style.transform = `perspective(700px) rotateX(${(-y * 4).toFixed(2)}deg) rotateY(${(x * 4).toFixed(2)}deg) translateY(-2px)`;
-    });
-    card.addEventListener("mouseleave", () => {
-      card.style.transform = "";
+      card.style.setProperty("--mx", `${e.clientX - r.left}px`);
+      card.style.setProperty("--my", `${e.clientY - r.top}px`);
     });
   });
 })();
